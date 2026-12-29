@@ -63,8 +63,19 @@
         </div>
         <div class="work-grid">
           <article class="work-card">
-            <div class="card-art art-growth" aria-hidden="true">
+            <div class="card-art art-ai" aria-hidden="true">
               <span class="art-number">01</span>
+              <svg viewBox="0 0 240 130" fill="none" focusable="false"><g stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M45 36L120 65L195 36M45 94L120 65L195 94M45 36V94M195 36V94" stroke-dasharray="4 4"/><rect x="98" y="43" width="44" height="44" rx="7" fill="#f8f7f3"/><circle cx="45" cy="36" r="13" fill="#e5e9f1"/><circle cx="195" cy="36" r="13" fill="#e5e9f1"/><circle cx="45" cy="94" r="13" fill="#e5e9f1"/><circle cx="195" cy="94" r="13" fill="#e5e9f1"/><path d="M110 65h20M120 55v20"/></g></svg>
+            </div>
+            <div class="card-body">
+              <p class="eyebrow">Strategy &amp; technology</p>
+              <h3><a href="work/ai-consulting.html">AI and the consulting services industry <span aria-hidden="true">↗</span></a></h3>
+              <p>How generative AI is reshaping service portfolios, delivery models, differentiation and financial discipline.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div class="card-art art-growth" aria-hidden="true">
+              <span class="art-number">02</span>
               <svg viewBox="0 0 240 130" fill="none" focusable="false"><path d="M20 110H220M20 110V15" stroke="currentColor" stroke-opacity=".32"/><path d="M38 96L84 70L119 82L177 34L212 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M197 18H212V33" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="84" cy="70" r="4" fill="currentColor"/><circle cx="119" cy="82" r="4" fill="currentColor"/><circle cx="177" cy="34" r="4" fill="currentColor"/></svg>
             </div>
             <div class="card-body">
@@ -76,7 +87,7 @@
           </article>
           <article class="work-card">
             <div class="card-art art-supply" aria-hidden="true">
-              <span class="art-number">02</span>
+              <span class="art-number">03</span>
               <svg viewBox="0 0 240 130" fill="none" focusable="false"><path d="M45 40H116L190 40M45 40L80 96H160L190 40M116 40L80 96M116 40L160 96" stroke="currentColor" stroke-width="1.5" stroke-opacity=".65" stroke-dasharray="4 4"/><g stroke="currentColor" stroke-width="2" fill="#dce9df"><rect x="26" y="23" width="38" height="34" rx="5"/><rect x="97" y="23" width="38" height="34" rx="5"/><rect x="171" y="23" width="38" height="34" rx="5"/><rect x="61" y="79" width="38" height="34" rx="5"/><rect x="141" y="79" width="38" height="34" rx="5"/></g><path d="M111 38h10m-5-5v10M74 95h12M154 95h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
             </div>
             <div class="card-body">
@@ -93,19 +104,33 @@
       <div class="shell contact-panel">
         <div><p class="eyebrow">02 / Contact</p><h2 id="contact-title">Let's connect<span class="accent">.</span></h2><p>Interested in discussing strategy, operations, business transformation or potential opportunities?</p></div>
         <dl class="contact-list">
-          <!-- Replace these placeholders with your real details. Use mailto: for email and a full HTTPS URL for LinkedIn. -->
-          <div><dt>Email</dt><dd><span class="placeholder">[ADD EMAIL ADDRESS]</span></dd></div>
-          <div><dt>LinkedIn</dt><dd><span class="placeholder">[ADD LINKEDIN PROFILE URL]</span></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:svaru97@gmail.com">svaru97@gmail.com</a></dd></div>
+          <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/varun-suresh-/">View LinkedIn profile <span aria-hidden="true">↗</span></a></dd></div>
           <div><dt>Writing</dt><dd><a href="https://vsdelves.wixsite.com/vs-delves">VS Delves <span aria-hidden="true">↗</span></a></dd></div>
         </dl>
       </div>
     </section>
   </main>
-  <footer class="site-footer">
+  <footer class="site-footer" id="site-footer">
     <div class="shell footer-inner">
       <span>Varun Suresh <span class="footer-dot" aria-hidden="true">·</span> Portfolio</span>
-      <a href="index.html#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      <div class="footer-links"><a href="#privacy-notice" class="privacy-link" aria-haspopup="dialog">Privacy</a><a href="index.html#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
     </div>
   </footer>
+  <dialog class="privacy-dialog" id="privacy-notice" aria-labelledby="privacy-title" aria-describedby="privacy-intro">
+    <div class="privacy-heading">
+      <h2 id="privacy-title">Privacy notice</h2>
+      <form method="dialog"><button class="button button-secondary" type="submit" autofocus>Close</button></form>
+      <a class="button button-secondary privacy-fallback-close" href="#site-footer">Close</a>
+    </div>
+    <div class="privacy-body">
+      <p id="privacy-intro">This website uses Google Analytics, which sets cookies.</p>
+      <p>Google Analytics collects information such as pages viewed, referral source, device and browser, and approximate location. This data, including the IP address transmitted with requests, goes to Google.</p>
+      <p>GitHub Pages logs visitor IP addresses for security purposes.</p>
+      <p>You can opt out through your browser's cookie settings or the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</a>.</p>
+      <p>Learn more about <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a>.</p>
+      <p>For privacy questions, email <a href="mailto:svaru97@gmail.com">svaru97@gmail.com</a>.</p>
+    </div>
+  </dialog>
 </body>
 </html>

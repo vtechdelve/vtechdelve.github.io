@@ -52,3 +52,41 @@
     }
   });
 })();
+
+/* Privacy notice: native modal dialog provides keyboard focus containment. */
+(() => {
+  'use strict';
+  const dialog = document.getElementById('privacy-notice');
+  if (!dialog || typeof dialog.showModal !== 'function') return;
+  let opener = null;
+  document.querySelectorAll('.privacy-link').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      if (dialog.open) return;
+      opener = link;
+      dialog.showModal();
+    });
+  });
+  dialog.addEventListener('close', () => {
+    if (opener && opener.isConnected) opener.focus({ preventScroll: true });
+    opener = null;
+  });
+})();
+
+/* Benchmark explorer: all data is present in HTML, even without JavaScript. */
+(() => {
+  'use strict';
+  document.querySelectorAll('[data-metric-explorer]').forEach((explorer) => {
+    const control = explorer.querySelector('.metric-control');
+    const select = explorer.querySelector('select');
+    const panels = Array.from(explorer.querySelectorAll('[data-chart-panel]'));
+    if (!control || !select || !panels.length) return;
+    const render = () => {
+      panels.forEach((panel) => { panel.hidden = panel.dataset.chartPanel !== select.value; });
+    };
+    select.addEventListener('change', render);
+    control.hidden = false;
+    render();
+  });
+})();
